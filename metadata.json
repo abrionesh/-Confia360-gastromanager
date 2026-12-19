@@ -1,0 +1,6 @@
+{
+  "name": "GastroNorm ERP - Modelo de Producto, Recetas y Escandallos",
+  "description": "Sistema de gestión F&B normalizado para hostelería: categorías, productos de venta, variantes, recetas versionadas, escandallos históricos, inventario de artículos por lote, TPV con modificadores y trazabilidad 360°.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
